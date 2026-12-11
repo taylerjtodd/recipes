@@ -18,15 +18,23 @@
         "notes": "about 4 medium, peeled and cut into 1-inch cubes"
       },
       {
-        "name": "Olive Oil",
+        "name": "Avocado Oil",
         "quantity": 2,
         "unit": "tbsp"
       },
       {
+        "key": "Maple Syrup Glaze",
         "name": "Maple Syrup",
-        "quantity": 3,
+        "quantity": 2,
         "unit": "tbsp",
-        "notes": "pure, divided"
+        "notes": "pure, for glaze"
+      },
+      {
+        "key": "Maple Syrup Ricotta",
+        "name": "Maple Syrup",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "pure, for whipped ricotta"
       },
       {
         "name": "Ground Cinnamon",
@@ -92,9 +100,9 @@
     ],
     "steps": [
       "Preheat your oven to 425°F (220°C). Line a large rimmed baking sheet with parchment paper.",
-      "In a large bowl, toss {{Sweet Potatoes}} with {{Olive Oil}}, 2 tablespoons of {{Maple Syrup}}, {{Ground Cinnamon}}, {{Ground Nutmeg}}, {{Kosher Salt}}, and {{Black Pepper}} until evenly coated.",
+      "In a large bowl, toss {{Sweet Potatoes}} with {{Olive Oil}}, {{Maple Syrup Glaze}}, {{Ground Cinnamon}}, {{Ground Nutmeg}}, {{Kosher Salt}}, and {{Black Pepper}} until evenly coated.",
       "Spread the sweet potatoes in a single layer on the prepared baking sheet, leaving space between pieces. Roast for 20 minutes, flip each piece, then roast for another 15–20 minutes until caramelized on the edges and tender through the center when pierced with a fork.",
-      "While the sweet potatoes roast, make the whipped ricotta topping: combine {{Part-Skim Ricotta}}, the remaining 1 tablespoon of {{Maple Syrup}}, {{Vanilla Extract}}, and {{Orange Zest}} in a food processor or blender. Process for 60–90 seconds until completely smooth and fluffy. Taste and stir in {{Powdered Sugar}} if desired. Refrigerate until ready to serve.",
+      "While the sweet potatoes roast, make the whipped ricotta topping: combine {{Part-Skim Ricotta}}, {{Maple Syrup Ricotta}}, {{Vanilla Extract}}, and {{Orange Zest}} in a food processor or blender. Process for 60–90 seconds until completely smooth and fluffy. Taste and stir in {{Powdered Sugar}} if desired. Refrigerate until ready to serve.",
       "In a dry skillet over medium heat, toast {{Pecans}}, stirring frequently, for 3–4 minutes until fragrant and lightly golden. Remove from heat immediately and set aside.",
       "When the sweet potatoes come out of the oven, transfer them to a serving platter. Dollop or spread the whipped ricotta over the top.",
       "Scatter {{Dried Cranberries}} and toasted {{Pecans}} evenly over the dish. Garnish with {{Fresh Thyme}} leaves if using. Serve warm."
