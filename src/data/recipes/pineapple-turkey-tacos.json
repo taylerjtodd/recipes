@@ -1,0 +1,149 @@
+[
+  {
+    "title": "Pineapple Turkey Tacos",
+    "category": "Dinner",
+    "tags": [
+      "tacos",
+      "turkey",
+      "pineapple",
+      "al pastor",
+      "mexican",
+      "smoky",
+      "spicy",
+      "weeknight"
+    ],
+    "ingredients": [
+      {
+        "name": "Ground Turkey",
+        "quantity": 1,
+        "unit": "lb"
+      },
+      {
+        "name": "Pineapple Tidbits",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "canned, drained with juice reserved"
+      },
+      {
+        "name": "Pineapple Juice",
+        "quantity": 0.333,
+        "unit": "cup",
+        "notes": "reserved from the canned pineapple tidbits"
+      },
+      {
+        "name": "Tomato Paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Chipotle Pepper",
+        "quantity": 1,
+        "unit": "whole",
+        "notes": "homemade smoked and frozen; thawed and finely minced"
+      },
+      {
+        "name": "Ancho Chili Powder",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Guajillo Chili Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "New Mexico Chili Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Cumin",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Garlic Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Onion Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Mexican Oregano",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "dried; or substitute regular dried oregano"
+      },
+      {
+        "name": "Cayenne Pepper",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "optional, for extra heat"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.75,
+        "unit": "tsp",
+        "notes": "adjust to taste"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "freshly ground"
+      },
+      {
+        "name": "Avocado Oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "or olive oil"
+      },
+      {
+        "name": "Apple Cider Vinegar",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "or white vinegar, to balance sweetness"
+      },
+      {
+        "name": "Lime Juice",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "fresh, plus extra lime wedges for serving"
+      },
+      {
+        "name": "Corn Tortillas",
+        "quantity": 8,
+        "unit": "whole",
+        "notes": "warmed, for serving"
+      },
+      {
+        "name": "Fresh Cilantro",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "optional topping, chopped"
+      },
+      {
+        "name": "White Onion",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "optional topping, finely diced"
+      }
+    ],
+    "steps": [
+      "Drain {{Pineapple Tidbits}}, reserving the juice in a small bowl or measuring cup. Pat the pineapple tidbits dry with a paper towel so they brown instead of steaming.",
+      "Thaw and finely mince {{Chipotle Pepper}}, removing the seeds if you prefer milder heat. In a small bowl, combine {{Ancho Chili Powder}}, {{Guajillo Chili Powder}}, {{New Mexico Chili Powder}}, {{Ground Cumin}}, {{Garlic Powder}}, {{Onion Powder}}, {{Mexican Oregano}}, {{Salt}}, {{Black Pepper}}, and {{Cayenne Pepper}} (if using).",
+      "Heat {{Avocado Oil}} in a large skillet over medium-high heat until shimmering. Add the dried pineapple tidbits in a single layer and sear undisturbed for 2–3 minutes until caramelized and lightly charred on the edges, then stir and cook 1 minute more. Transfer the charred pineapple to a plate, leaving the oil in the skillet.",
+      "Add {{Ground Turkey}} and the minced chipotle to the hot skillet. Cook over medium-high heat, breaking up the meat with a wooden spoon, until browned and cooked through, about 6–8 minutes.",
+      "Clear a small space in the center of the skillet, add {{Tomato Paste}}, and cook for 1 minute, stirring, until darkened and fragrant. Sprinkle in the mixed chili spices and stir everything together for 30–60 seconds to bloom the spices.",
+      "Pour in the reserved {{Pineapple Juice}} and {{Apple Cider Vinegar}}, scraping up any browned bits from the bottom of the pan. Simmer over medium heat for 2–3 minutes until the sauce thickens and coats the turkey in a glossy glaze.",
+      "Fold the charred pineapple back into the skillet, remove from heat, and stir in {{Lime Juice}}. Taste and adjust salt or acidity as needed.",
+      "Warm {{Corn Tortillas}} in a dry skillet or directly over a burner flame until pliable and lightly blistered. Spoon the pineapple turkey filling into the tortillas and top with {{Fresh Cilantro}} and {{White Onion}} if desired."
+    ],
+    "servings": 4,
+    "serving_size": 2,
+    "serving_size_units": "tacos"
+  }
+]
