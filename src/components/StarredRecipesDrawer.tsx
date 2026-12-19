@@ -1,6 +1,7 @@
 "use client";
 
 import { useStarredRecipes } from "@/hooks/useStarredRecipes";
+import { getRecipeSlug } from "@/utils/slug";
 import { Star, ShoppingCart } from "lucide-react";
 import Link from "@/components/core/Link";
 import {
@@ -47,7 +48,7 @@ export function StarredRecipesDrawer() {
                   <li key={title} className="flex items-center justify-between p-3 rounded-lg border border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-gray-900/50">
                     <DrawerClose asChild>
                       <Link
-                        href={`/recipes/${title.toLowerCase().replace(/ /g, "-")}`}
+                        href={`/recipes/${getRecipeSlug(title)}`}
                         className="font-medium text-gray-900 dark:text-gray-100 hover:text-blue-600 dark:hover:text-blue-400 truncate pr-4 flex-1"
                       >
                         {title}

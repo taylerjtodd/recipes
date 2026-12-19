@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "@/components/core/Link";
 import recipes from "@/data/recipes.json";
 import { Recipe } from "@/types/recipe";
+import { getRecipeSlug } from "@/utils/slug";
 
 const searchString = (recipe: Recipe) => {
   return `${recipe.title}|${recipe.tags.join(", ")}|${recipe.category}|${recipe.ingredients.map(i => i.name).join('|')}`
@@ -42,7 +43,7 @@ export default function Home() {
           {filteredRecipes.map((recipe) => (
             <tr key={recipe.title}>
               <td className="border border-gray-300 dark:border-gray-700 p-2">
-                <Link href={`/recipes/${recipe.title.toLowerCase().replace(/ /g, "-")}`}>
+                <Link href={`/recipes/${getRecipeSlug(recipe.title)}`}>
                   {recipe.title}
                 </Link>
               </td>

@@ -5,6 +5,7 @@ import { useStarredRecipes } from "@/hooks/useStarredRecipes";
 import recipes from "@/data/recipes.json";
 import { Recipe } from "@/types/recipe";
 import { formatMeasurement } from "@/utils/formatters";
+import { getRecipeSlug } from "@/utils/slug";
 import Paper from "@/components/core/Paper";
 import Link from "@/components/core/Link";
 import { ShoppingCart, Check, RotateCcw } from "lucide-react";
@@ -248,7 +249,7 @@ export default function ShoppingListPage() {
                 {starredRecipes.map((title) => (
                   <Link
                     key={title}
-                    href={`/recipes/${title.toLowerCase().replace(/ /g, "-")}`}
+                    href={`/recipes/${getRecipeSlug(title)}`}
                     unstyled
                     className="px-3 py-1.5 bg-slate-50 dark:bg-slate-800/50 text-slate-600 dark:text-slate-400 rounded-lg text-xs font-medium no-underline border border-slate-100 dark:border-slate-700 hover:border-blue-200 dark:hover:border-blue-800 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                   >
