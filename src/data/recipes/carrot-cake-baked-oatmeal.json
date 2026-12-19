@@ -1,0 +1,143 @@
+[
+  {
+    "title": "Carrot Cake Baked Oatmeal",
+    "category": "Breakfast",
+    "tags": [
+      "breakfast",
+      "oatmeal",
+      "baked oatmeal",
+      "carrot cake",
+      "meal prep",
+      "make ahead"
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": 2,
+        "unit": "cup",
+        "notes": "old-fashioned, not quick oats"
+      },
+      {
+        "name": "Ground Flaxseed",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "optional, for extra fiber and structure"
+      },
+      {
+        "name": "Baking Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Cinnamon",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Nutmeg",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Cloves",
+        "quantity": 0.125,
+        "unit": "tsp",
+        "notes": "a pinch, for classic carrot cake warmth"
+      },
+      {
+        "name": "Kosher Salt",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "or fine sea salt"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1.5,
+        "unit": "cup",
+        "notes": "finely grated, about 2–3 medium carrots"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "roughly chopped, reserving a small handful for the top; or pecans"
+      },
+      {
+        "name": "Raisins",
+        "quantity": 0.333,
+        "unit": "cup",
+        "notes": "optional; or golden raisins"
+      },
+      {
+        "name": "Unsweetened Almond Milk",
+        "quantity": 1.75,
+        "unit": "cup",
+        "notes": "or milk of choice"
+      },
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "whole",
+        "notes": "large"
+      },
+      {
+        "name": "Maple Syrup",
+        "quantity": 0.333,
+        "unit": "cup",
+        "notes": "pure"
+      },
+      {
+        "name": "Unsweetened Applesauce",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Avocado Oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "or melted coconut oil"
+      },
+      {
+        "name": "Vanilla Extract",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cream Cheese",
+        "quantity": 2,
+        "unit": "oz",
+        "notes": "optional for topping, softened; light or full-fat"
+      },
+      {
+        "name": "Plain Greek Yogurt",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "optional for topping"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "optional for topping; or powdered sugar"
+      }
+    ],
+    "steps": [
+      "Preheat your oven to 350°F (175°C) and lightly grease an 8×8-inch baking dish.",
+      "In a large bowl, whisk together {{Rolled Oats}}, {{Ground Flaxseed}} (if using), {{Baking Powder}}, {{Ground Cinnamon}}, {{Ground Ginger}}, {{Ground Nutmeg}}, {{Ground Cloves}}, and {{Kosher Salt}}.",
+      "In a medium bowl, whisk {{Eggs}}, {{Unsweetened Almond Milk}}, {{Maple Syrup}}, {{Unsweetened Applesauce}}, {{Avocado Oil}}, and {{Vanilla Extract}} until smooth and well combined.",
+      "Pour the wet mixture into the dry ingredients and stir to combine. Fold in finely grated {{Carrots}}, {{Raisins}} (if using), and most of the chopped {{Walnuts}}, reserving a small handful to scatter over the top.",
+      "Pour the mixture into the prepared baking dish and spread into an even layer, gently pressing any exposed oats down into the liquid. Sprinkle the reserved walnuts over the top.",
+      "Bake uncovered for 40–45 minutes, until the edges are golden brown, the top is set, and the center no longer jiggles when gently shaken. Let cool for 10 minutes before slicing so it firms up.",
+      "Optional cream cheese yogurt topping: beat softened {{Cream Cheese}} until smooth, then whisk in {{Plain Greek Yogurt}} and {{Honey}} until creamy and glossy. Dollop or drizzle over warm slices to serve.",
+      "Store covered in the refrigerator for up to 5 days, keeping any topping separate. Reheat individual squares in the microwave with a splash of milk for 45–60 seconds, or enjoy chilled."
+    ],
+    "servings": 6,
+    "serving_size": 1,
+    "serving_size_units": "square"
+  }
+]

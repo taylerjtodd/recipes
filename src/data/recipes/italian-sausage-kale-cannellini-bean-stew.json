@@ -1,0 +1,145 @@
+[
+  {
+    "title": "Italian Sausage, Kale, and Cannellini Bean Stew",
+    "category": "Dinner",
+    "tags": [
+      "dinner",
+      "soup",
+      "stew",
+      "italian sausage",
+      "kale",
+      "cannellini beans",
+      "white beans",
+      "comfort food",
+      "weeknight",
+      "one pot",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "name": "Italian Sausage",
+        "quantity": 1,
+        "unit": "lb",
+        "notes": "bulk mild or hot; or 1 lb ground turkey/pork seasoned with the Italian Sausage Seasoning recipe"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "extra-virgin, used if browning lean turkey sausage or if the pot looks dry"
+      },
+      {
+        "name": "Yellow Onion",
+        "quantity": 1,
+        "unit": "whole",
+        "notes": "medium, diced"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "whole",
+        "notes": "medium, diced"
+      },
+      {
+        "name": "Celery",
+        "quantity": 2,
+        "unit": "stalk",
+        "notes": "diced"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "clove",
+        "notes": "minced"
+      },
+      {
+        "name": "Tomato Paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fennel Seed",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "optional, lightly crushed to boost sausage flavor"
+      },
+      {
+        "name": "Italian Seasoning",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Crushed Red Pepper",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "optional, adjust to taste"
+      },
+      {
+        "name": "Bay Leaf",
+        "quantity": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "Cannellini Beans",
+        "quantity": 2,
+        "unit": "can",
+        "notes": "15 oz each, drained and rinsed"
+      },
+      {
+        "name": "Diced Tomatoes",
+        "quantity": 1,
+        "unit": "can",
+        "notes": "14.5 oz, fire-roasted preferred, undrained"
+      },
+      {
+        "name": "Chicken Broth",
+        "quantity": 4,
+        "unit": "cup",
+        "notes": "low-sodium (one 32 fl oz carton); add a splash more if you prefer a thinner soup"
+      },
+      {
+        "name": "Lacinato Kale",
+        "quantity": 1,
+        "unit": "bunch",
+        "notes": "about 6–8 oz, stems removed and leaves roughly chopped; or curly kale"
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "fresh, to brighten at the end"
+      },
+      {
+        "name": "Kosher Salt",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "adjust to taste"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "freshly ground"
+      },
+      {
+        "name": "Parmesan Cheese",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "optional for serving, freshly grated; plus a rind to simmer with the broth if you have one"
+      }
+    ],
+    "steps": [
+      "Heat a large Dutch oven or heavy soup pot over medium-high heat. Add {{Olive Oil}} (especially if using lean turkey sausage) and {{Italian Sausage}}, breaking it into bite-sized crumbles with a wooden spoon. Cook until well browned and cooked through, about 6–8 minutes. If there is excess fat, spoon off all but about 1 tablespoon.",
+      "Add diced {{Yellow Onion}}, {{Carrots}}, and {{Celery}} along with a pinch of the {{Kosher Salt}}. Cook, stirring occasionally, for 5–6 minutes until softened and lightly golden.",
+      "Stir in minced {{Garlic}}, {{Tomato Paste}}, {{Fennel Seed}} (if using), {{Italian Seasoning}}, {{Crushed Red Pepper}} (if using), and {{Black Pepper}}. Cook for 1–2 minutes, stirring constantly, until the tomato paste darkens slightly and the spices are fragrant.",
+      "Pour in {{Chicken Broth}} and undrained {{Diced Tomatoes}}, scraping up any browned bits from the bottom of the pot. Stir in the drained {{Cannellini Beans}} and drop in the {{Bay Leaf}} (plus a Parmesan rind, if using).",
+      "Bring to a boil, then reduce the heat to medium-low and simmer uncovered for 15–20 minutes, until the carrots are tender and the flavors meld.",
+      "To give the broth a creamy, stew-like body, lightly mash a scoop of beans and broth against the side of the pot (or in a small bowl with a fork) and stir back in. Add a splash of broth or water if you prefer it more brothy.",
+      "Stir in the chopped {{Lacinato Kale}} and simmer for 5 minutes more, until the kale is wilted and tender. Remove and discard the bay leaf (and Parmesan rind, if used).",
+      "Remove from heat and stir in {{Lemon Juice}}. Taste and adjust with the remaining salt, pepper, or extra heat as needed. Ladle into bowls and top with grated {{Parmesan Cheese}} if desired."
+    ],
+    "servings": 6,
+    "serving_size": 1.5,
+    "serving_size_units": "cups"
+  }
+]

@@ -483,6 +483,147 @@
     "serving_size_units": "lb"
   },
   {
+    "title": "Carrot Cake Baked Oatmeal",
+    "category": "Breakfast",
+    "tags": [
+      "breakfast",
+      "oatmeal",
+      "baked oatmeal",
+      "carrot cake",
+      "meal prep",
+      "make ahead"
+    ],
+    "ingredients": [
+      {
+        "name": "Rolled Oats",
+        "quantity": 2,
+        "unit": "cup",
+        "notes": "old-fashioned, not quick oats"
+      },
+      {
+        "name": "Ground Flaxseed",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "optional, for extra fiber and structure"
+      },
+      {
+        "name": "Baking Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Cinnamon",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Ginger",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Nutmeg",
+        "quantity": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ground Cloves",
+        "quantity": 0.125,
+        "unit": "tsp",
+        "notes": "a pinch, for classic carrot cake warmth"
+      },
+      {
+        "name": "Kosher Salt",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "or fine sea salt"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1.5,
+        "unit": "cup",
+        "notes": "finely grated, about 2–3 medium carrots"
+      },
+      {
+        "name": "Walnuts",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "roughly chopped, reserving a small handful for the top; or pecans"
+      },
+      {
+        "name": "Raisins",
+        "quantity": 0.333,
+        "unit": "cup",
+        "notes": "optional; or golden raisins"
+      },
+      {
+        "name": "Unsweetened Almond Milk",
+        "quantity": 1.75,
+        "unit": "cup",
+        "notes": "or milk of choice"
+      },
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "whole",
+        "notes": "large"
+      },
+      {
+        "name": "Maple Syrup",
+        "quantity": 0.333,
+        "unit": "cup",
+        "notes": "pure"
+      },
+      {
+        "name": "Unsweetened Applesauce",
+        "quantity": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Avocado Oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "or melted coconut oil"
+      },
+      {
+        "name": "Vanilla Extract",
+        "quantity": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cream Cheese",
+        "quantity": 2,
+        "unit": "oz",
+        "notes": "optional for topping, softened; light or full-fat"
+      },
+      {
+        "name": "Plain Greek Yogurt",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "optional for topping"
+      },
+      {
+        "name": "Honey",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "optional for topping; or powdered sugar"
+      }
+    ],
+    "steps": [
+      "Preheat your oven to 350°F (175°C) and lightly grease an 8×8-inch baking dish.",
+      "In a large bowl, whisk together {{Rolled Oats}}, {{Ground Flaxseed}} (if using), {{Baking Powder}}, {{Ground Cinnamon}}, {{Ground Ginger}}, {{Ground Nutmeg}}, {{Ground Cloves}}, and {{Kosher Salt}}.",
+      "In a medium bowl, whisk {{Eggs}}, {{Unsweetened Almond Milk}}, {{Maple Syrup}}, {{Unsweetened Applesauce}}, {{Avocado Oil}}, and {{Vanilla Extract}} until smooth and well combined.",
+      "Pour the wet mixture into the dry ingredients and stir to combine. Fold in finely grated {{Carrots}}, {{Raisins}} (if using), and most of the chopped {{Walnuts}}, reserving a small handful to scatter over the top.",
+      "Pour the mixture into the prepared baking dish and spread into an even layer, gently pressing any exposed oats down into the liquid. Sprinkle the reserved walnuts over the top.",
+      "Bake uncovered for 40–45 minutes, until the edges are golden brown, the top is set, and the center no longer jiggles when gently shaken. Let cool for 10 minutes before slicing so it firms up.",
+      "Optional cream cheese yogurt topping: beat softened {{Cream Cheese}} until smooth, then whisk in {{Plain Greek Yogurt}} and {{Honey}} until creamy and glossy. Dollop or drizzle over warm slices to serve.",
+      "Store covered in the refrigerator for up to 5 days, keeping any topping separate. Reheat individual squares in the microwave with a splash of milk for 45–60 seconds, or enjoy chilled."
+    ],
+    "servings": 6,
+    "serving_size": 1,
+    "serving_size_units": "square"
+  },
+  {
     "title": "Cherry Pistachio Protein Balls",
     "category": "Snack",
     "tags": [
@@ -801,6 +942,149 @@
     "servings": 3,
     "serving_size": 1,
     "serving_size_units": "bowls"
+  },
+  {
+    "title": "Italian Sausage, Kale, and Cannellini Bean Stew",
+    "category": "Dinner",
+    "tags": [
+      "dinner",
+      "soup",
+      "stew",
+      "italian sausage",
+      "kale",
+      "cannellini beans",
+      "white beans",
+      "comfort food",
+      "weeknight",
+      "one pot",
+      "meal prep"
+    ],
+    "ingredients": [
+      {
+        "name": "Italian Sausage",
+        "quantity": 1,
+        "unit": "lb",
+        "notes": "bulk mild or hot; or 1 lb ground turkey/pork seasoned with the Italian Sausage Seasoning recipe"
+      },
+      {
+        "name": "Olive Oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "extra-virgin, used if browning lean turkey sausage or if the pot looks dry"
+      },
+      {
+        "name": "Yellow Onion",
+        "quantity": 1,
+        "unit": "whole",
+        "notes": "medium, diced"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 2,
+        "unit": "whole",
+        "notes": "medium, diced"
+      },
+      {
+        "name": "Celery",
+        "quantity": 2,
+        "unit": "stalk",
+        "notes": "diced"
+      },
+      {
+        "name": "Garlic",
+        "quantity": 4,
+        "unit": "clove",
+        "notes": "minced"
+      },
+      {
+        "name": "Tomato Paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fennel Seed",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "optional, lightly crushed to boost sausage flavor"
+      },
+      {
+        "name": "Italian Seasoning",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Crushed Red Pepper",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "optional, adjust to taste"
+      },
+      {
+        "name": "Bay Leaf",
+        "quantity": 1,
+        "unit": "whole"
+      },
+      {
+        "name": "Cannellini Beans",
+        "quantity": 2,
+        "unit": "can",
+        "notes": "15 oz each, drained and rinsed"
+      },
+      {
+        "name": "Diced Tomatoes",
+        "quantity": 1,
+        "unit": "can",
+        "notes": "14.5 oz, fire-roasted preferred, undrained"
+      },
+      {
+        "name": "Chicken Broth",
+        "quantity": 4,
+        "unit": "cup",
+        "notes": "low-sodium (one 32 fl oz carton); add a splash more if you prefer a thinner soup"
+      },
+      {
+        "name": "Lacinato Kale",
+        "quantity": 1,
+        "unit": "bunch",
+        "notes": "about 6–8 oz, stems removed and leaves roughly chopped; or curly kale"
+      },
+      {
+        "name": "Lemon Juice",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "fresh, to brighten at the end"
+      },
+      {
+        "name": "Kosher Salt",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "adjust to taste"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "freshly ground"
+      },
+      {
+        "name": "Parmesan Cheese",
+        "quantity": 0.25,
+        "unit": "cup",
+        "notes": "optional for serving, freshly grated; plus a rind to simmer with the broth if you have one"
+      }
+    ],
+    "steps": [
+      "Heat a large Dutch oven or heavy soup pot over medium-high heat. Add {{Olive Oil}} (especially if using lean turkey sausage) and {{Italian Sausage}}, breaking it into bite-sized crumbles with a wooden spoon. Cook until well browned and cooked through, about 6–8 minutes. If there is excess fat, spoon off all but about 1 tablespoon.",
+      "Add diced {{Yellow Onion}}, {{Carrots}}, and {{Celery}} along with a pinch of the {{Kosher Salt}}. Cook, stirring occasionally, for 5–6 minutes until softened and lightly golden.",
+      "Stir in minced {{Garlic}}, {{Tomato Paste}}, {{Fennel Seed}} (if using), {{Italian Seasoning}}, {{Crushed Red Pepper}} (if using), and {{Black Pepper}}. Cook for 1–2 minutes, stirring constantly, until the tomato paste darkens slightly and the spices are fragrant.",
+      "Pour in {{Chicken Broth}} and undrained {{Diced Tomatoes}}, scraping up any browned bits from the bottom of the pot. Stir in the drained {{Cannellini Beans}} and drop in the {{Bay Leaf}} (plus a Parmesan rind, if using).",
+      "Bring to a boil, then reduce the heat to medium-low and simmer uncovered for 15–20 minutes, until the carrots are tender and the flavors meld.",
+      "To give the broth a creamy, stew-like body, lightly mash a scoop of beans and broth against the side of the pot (or in a small bowl with a fork) and stir back in. Add a splash of broth or water if you prefer it more brothy.",
+      "Stir in the chopped {{Lacinato Kale}} and simmer for 5 minutes more, until the kale is wilted and tender. Remove and discard the bay leaf (and Parmesan rind, if used).",
+      "Remove from heat and stir in {{Lemon Juice}}. Taste and adjust with the remaining salt, pepper, or extra heat as needed. Ladle into bowls and top with grated {{Parmesan Cheese}} if desired."
+    ],
+    "servings": 6,
+    "serving_size": 1.5,
+    "serving_size_units": "cups"
   },
   {
     "title": "Italian Sausage Seasoning",
