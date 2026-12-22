@@ -1764,6 +1764,116 @@
     "serving_size_units": "cups"
   },
   {
+    "title": "Spicy Chex Mix",
+    "category": "Snack",
+    "tags": [
+      "snack",
+      "chex mix",
+      "spicy",
+      "baked",
+      "party",
+      "holiday",
+      "low saturated fat",
+      "dairy free"
+    ],
+    "ingredients": [
+      {
+        "name": "Corn Chex",
+        "quantity": 3,
+        "unit": "cup",
+        "notes": "or substitute all 3 Chex varieties with 9 cups Crispix"
+      },
+      {
+        "name": "Rice Chex",
+        "quantity": 3,
+        "unit": "cup"
+      },
+      {
+        "name": "Wheat Chex",
+        "quantity": 3,
+        "unit": "cup"
+      },
+      {
+        "name": "Mixed Nuts",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "lightly salted or unsalted"
+      },
+      {
+        "name": "Mini Pretzels",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Bagel Chips",
+        "quantity": 1,
+        "unit": "cup",
+        "notes": "garlic or plain, broken into bite-sized pieces; or rye chips, Cheddar Goldfish (Flavor Blasted/Extra Cheddar work well), or Cheez-Its"
+      },
+      {
+        "name": "Avocado Oil",
+        "quantity": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Worcestershire Sauce",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Hot Sauce",
+        "quantity": 1,
+        "unit": "tsp",
+        "notes": "e.g., Frank's RedHot or Tabasco; add more for extra heat"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.75,
+        "unit": "tsp",
+        "notes": "table salt"
+      },
+      {
+        "name": "MSG",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "adjust up to 1/2 tsp for extra umami"
+      },
+      {
+        "name": "Garlic Powder",
+        "quantity": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "name": "Onion Powder",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Smoked Paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cayenne Pepper",
+        "quantity": 0.25,
+        "unit": "tsp",
+        "notes": "adjust up to 1/2 tsp for a spicier kick"
+      }
+    ],
+    "steps": [
+      "Preheat your oven to 250°F (120°C).",
+      "In a very large mixing bowl or ungreased roasting pan, combine {{Corn Chex}}, {{Rice Chex}}, {{Wheat Chex}}, {{Mixed Nuts}}, {{Mini Pretzels}}, and {{Bagel Chips}}. Gently toss to mix evenly.",
+      "In a small bowl, whisk {{MSG}} into {{Worcestershire Sauce}} and {{Hot Sauce}} until mostly dissolved. Whisk in {{Avocado Oil}}, {{Salt}}, {{Garlic Powder}}, {{Onion Powder}}, {{Smoked Paprika}}, and {{Cayenne Pepper}} until well combined and the spices are evenly dispersed.",
+      "Give the oil mixture one more quick whisk so the spices stay suspended, then drizzle it evenly over the cereal mixture a little at a time. Toss gently with a large rubber spatula until every piece is lightly coated.",
+      "Spread the mixture into an even layer in the roasting pan (or divide between two large rimmed baking sheets). Bake for 1 hour, stirring thoroughly every 15 minutes so the mix toasts evenly without scorching. (If using cheese crackers like Goldfish, check browning around 45 minutes or fold them in after the first 15 minutes.)",
+      "Remove from the oven and spread the mix onto paper towels (or parchment-lined baking sheets) to cool completely, about 20–30 minutes. It will crisp up even more as it cools.",
+      "Store in an airtight container at room temperature for up to 2 weeks."
+    ],
+    "servings": 24,
+    "serving_size": 0.5,
+    "serving_size_units": "cup"
+  },
+  {
     "title": "Thanksgiving Roasted Sweet Potatoes with Cinnamon Glaze",
     "category": "Side Dish",
     "tags": [
