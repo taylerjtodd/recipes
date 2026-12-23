@@ -1,0 +1,165 @@
+[
+  {
+    "title": "Turkey Meatloaf",
+    "category": "Dinner",
+    "tags": [
+      "dinner",
+      "turkey",
+      "meatloaf",
+      "comfort food",
+      "baked",
+      "weeknight",
+      "meal prep",
+      "low saturated fat"
+    ],
+    "ingredients": [
+      {
+        "name": "Olive Oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "or avocado oil, for sautéing the vegetables"
+      },
+      {
+        "name": "Carrots",
+        "quantity": 1,
+        "unit": "whole",
+        "notes": "medium-large, finely diced or shredded"
+      },
+      {
+        "name": "Celery",
+        "quantity": 2,
+        "unit": "stalk",
+        "notes": "finely diced"
+      },
+      {
+        "name": "Tomato Paste",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Panko Breadcrumbs",
+        "quantity": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "Milk",
+        "quantity": 0.333,
+        "unit": "cup",
+        "notes": "low-fat, skim, or unsweetened plant-based milk"
+      },
+      {
+        "name": "Ground Turkey",
+        "quantity": 2,
+        "unit": "lb",
+        "notes": "93% lean preferred; 85–93% stays juiciest"
+      },
+      {
+        "name": "Eggs",
+        "quantity": 2,
+        "unit": "whole",
+        "notes": "lightly beaten; or 1 whole egg plus 2 egg whites"
+      },
+      {
+        "key": "Worcestershire Sauce Loaf",
+        "name": "Worcestershire Sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "for the meatloaf"
+      },
+      {
+        "key": "Dijon Mustard Loaf",
+        "name": "Dijon Mustard",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "for the meatloaf"
+      },
+      {
+        "name": "Garlic Powder",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Onion Powder",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "notes": "adjust to taste for subtle savory flavor"
+      },
+      {
+        "name": "Italian Seasoning",
+        "quantity": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Smoked Paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Kosher Salt",
+        "quantity": 1.25,
+        "unit": "tsp",
+        "notes": "or about 3/4–1 tsp table salt; adjust to taste"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 0.75,
+        "unit": "tsp",
+        "notes": "freshly ground"
+      },
+      {
+        "name": "Ketchup",
+        "quantity": 0.5,
+        "unit": "cup",
+        "notes": "for the glaze"
+      },
+      {
+        "name": "Brown Sugar",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "packed, for the glaze; or substitute pure maple syrup"
+      },
+      {
+        "name": "Apple Cider Vinegar",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "for the glaze"
+      },
+      {
+        "key": "Dijon Mustard Glaze",
+        "name": "Dijon Mustard",
+        "quantity": 1,
+        "unit": "tbsp",
+        "notes": "for the glaze"
+      },
+      {
+        "key": "Worcestershire Sauce Glaze",
+        "name": "Worcestershire Sauce",
+        "quantity": 1,
+        "unit": "tsp",
+        "notes": "for the glaze"
+      },
+      {
+        "name": "Fresh Parsley",
+        "quantity": 2,
+        "unit": "tbsp",
+        "notes": "optional, finely chopped for garnish"
+      }
+    ],
+    "steps": [
+      "Preheat your oven to 375°F (190°C). Line a rimmed baking sheet with parchment paper (baking freeform gives better browning and prevents the loaf from steaming in its juices; a 9×5-inch loaf pan also works—just add 5–10 minutes of bake time).",
+      "Heat {{Olive Oil}} in a medium skillet over medium heat. Add finely diced {{Carrots}} and {{Celery}} with a pinch of the {{Kosher Salt}}. Cook, stirring occasionally, for 6–8 minutes until softened and any excess moisture has evaporated.",
+      "Add {{Tomato Paste}} to the skillet and cook for 1–2 minutes, stirring constantly, until it darkens slightly and becomes fragrant. Remove from heat and let cool for 5 minutes so the mixture doesn't cook the eggs.",
+      "While the vegetables cool, combine {{Panko Breadcrumbs}} and {{Milk}} in a large mixing bowl. Stir gently and let sit for 5 minutes so the breadcrumbs absorb the milk and form a soft paste (panade)—this keeps lean turkey tender and moist.",
+      "Add the lightly beaten {{Eggs}}, {{Worcestershire Sauce Loaf}}, {{Dijon Mustard Loaf}}, {{Garlic Powder}}, {{Onion Powder}}, {{Italian Seasoning}}, {{Smoked Paprika}}, remaining {{Kosher Salt}}, and {{Black Pepper}} to the soaked breadcrumbs. Stir to combine evenly.",
+      "Add the cooled sautéed vegetables and {{Ground Turkey}} to the bowl. Mix gently with your hands or a spatula just until evenly combined—avoid overworking the mixture so the meatloaf stays tender rather than dense.",
+      "Transfer the mixture to the prepared baking sheet and shape it into an even loaf, roughly 9 inches long by 5 inches wide and about 2 inches tall. Smooth the top and sides so it cooks evenly. Bake uncovered for 25 minutes.",
+      "While the meatloaf bakes, whisk together {{Ketchup}}, {{Brown Sugar}}, {{Apple Cider Vinegar}}, {{Dijon Mustard Glaze}}, and {{Worcestershire Sauce Glaze}} in a small bowl until smooth.",
+      "After 25 minutes, remove the meatloaf from the oven and brush about half of the glaze evenly over the top and sides. Return to the oven and bake for 15 minutes.",
+      "Brush with the remaining glaze and bake for another 10–15 minutes, until an instant-read thermometer inserted into the center reaches 165°F (74°C). For a deeper caramelized finish, broil on high for 1–2 minutes at the end, watching closely so the glaze doesn't scorch.",
+      "Let the meatloaf rest on the baking sheet for 10–15 minutes before slicing so the juices redistribute and slices hold together cleanly. Garnish with chopped {{Fresh Parsley}} if desired and serve warm."
+    ],
+    "servings": 6,
+    "serving_size": 1,
+    "serving_size_units": "slice"
+  }
+]
